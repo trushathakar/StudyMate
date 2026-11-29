@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyMate | Student Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <p class="eyebrow">YOUR PERSONAL STUDY SPACE</p>
+      <h1>StudyMate 📚</h1>
+      <p>Plan your study sessions, track your tasks, and make every day count.</p>
+    </header>
+
+    <section class="summary" aria-label="Study progress">
+      <div class="summary-card">
+        <span class="summary-number" id="totalCount">0</span>
+        <span class="summary-label">Total tasks</span>
+      </div>
+      <div class="summary-card">
+        <span class="summary-number" id="doneCount">0</span>
+        <span class="summary-label">Completed</span>
+      </div>
+      <div class="summary-card">
+        <span class="summary-number" id="progressPercent">0%</span>
+        <span class="summary-label">Progress</span>
+      </div>
+    </section>
+
+    <section class="planner">
+      <h2>Add a study task</h2>
+      <form id="taskForm">
+        <label for="taskInput">What do you need to study?</label>
+        <div class="form-row">
+          <input id="taskInput" type="text" placeholder="e.g. Revise Java inheritance" maxlength="90" required>
+          <button type="submit">Add task</button>
+        </div>
+      </form>
+
+      <div class="task-heading">
+        <h2>My tasks</h2>
+        <button id="clearButton" class="text-button" type="button">Clear completed</button>
+      </div>
+      <ul id="taskList" class="task-list">
+        <li class="empty-state">No tasks yet. Add your first study task above!</li>
+      </ul>
+    </section>
+
+    <footer>Small steps every day lead to big results. ✨</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
